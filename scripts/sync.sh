@@ -70,6 +70,11 @@ process() {
   repo="$(jq -r .repo <<<"$candidate")"
   name="$(jq -r .name <<<"$candidate")"
 
+  if [ "${repo,,}" = "${HUB_REPO,,}" ]; then
+    log "  $id : c’est ce dépôt de distribution, ignoré"
+    return 0
+  fi
+
   if ! release="$(source_api "repos/$repo/releases/latest" 2>/dev/null)"; then
     log "  $id : aucune release, ignorée"
     return 0
