@@ -1,0 +1,38 @@
+name: Synchroniser les paquets Linux
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Copier les derniers .deb et réécrire l’index
+        run: bash scripts/sync.sh
+        env:
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          HUB_REPO: ${{ github.repository }}
+
+      - name: Publier l’index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json index.tsv
+          if git diff --cached --quiet; then
+            echo "Index inchangé"
+          else
+            git commit -m "Mettre à jour l’index des paquets Linux"
+            git push
+          fi
