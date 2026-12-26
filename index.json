@@ -339,22 +339,6 @@
       }
     },
     {
-      "id": "swinux-linux",
-      "name": "swinux-Linux",
-      "package": "weathor",
-      "version": "2.12.2",
-      "architecture": "amd64",
-      "file": "weathor-desktop_2.12.2_amd64.deb",
-      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/swinux-linux/weathor-desktop_2.12.2_amd64.deb",
-      "sha256": "7fa676209e7ac9ec98036f12c05a9f587b8bd9f1c9aa2bb0d2d486494f1b650d",
-      "size": 75541416,
-      "source": {
-        "repo": "nouhailler/swinux-Linux",
-        "tag": "weathor",
-        "key": "nouhailler/swinux-Linux@weathor/weathor-desktop_2.12.2_amd64.deb/2026-12-26T19:22:09Z"
-      }
-    },
-    {
       "id": "syscontrolor",
       "name": "Syscontrolor",
       "package": "syscontrolor",
