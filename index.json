@@ -102,16 +102,16 @@
       "id": "iphotor",
       "name": "iphotor",
       "package": "iphotor",
-      "version": "4.1.0",
+      "version": "4.1.1",
       "architecture": "all",
-      "file": "iphotor_4.1.0_all.deb",
-      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/iphotor/iphotor_4.1.0_all.deb",
-      "sha256": "0278ced9b9b54ca5210fdb656d65bfd2b4a12832b9e2f65d9a9121cdef9d6f48",
-      "size": 678332,
+      "file": "iphotor_4.1.1_all.deb",
+      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/iphotor/iphotor_4.1.1_all.deb",
+      "sha256": "dbddfc07b8792abfab56eea03e574ddaf70c0a96582aed1c90296d19f9262d9f",
+      "size": 687188,
       "source": {
         "repo": "nouhailler/iphotor",
-        "tag": "v4.1.0",
-        "key": "nouhailler/iphotor@v4.1.0/iphotor_4.1.0_all.deb/2026-12-26T15:26:28Z"
+        "tag": "v4.1.1",
+        "key": "nouhailler/iphotor@v4.1.1/iphotor_4.1.1_all.deb/2026-12-26T20:24:05Z"
       }
     },
     {
