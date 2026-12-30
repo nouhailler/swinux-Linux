@@ -99,6 +99,22 @@
       }
     },
     {
+      "id": "iphotor",
+      "name": "iphotor",
+      "package": "iphotor",
+      "version": "4.1.5",
+      "architecture": "all",
+      "file": "iphotor_4.1.5_all.deb",
+      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/iphotor/iphotor_4.1.5_all.deb",
+      "sha256": "70bddf468feb142a1e3c0b23c82d8007cc027b83905e1888df14b6b139c1be56",
+      "size": 699080,
+      "source": {
+        "repo": "nouhailler/iphotor",
+        "tag": "v4.1.5",
+        "key": "nouhailler/iphotor@v4.1.5/iphotor_4.1.5_all.deb/2026-12-28T17:57:32Z"
+      }
+    },
+    {
       "id": "jardinator",
       "name": "Jardinator",
       "package": "jardinator",
@@ -144,6 +160,22 @@
         "repo": "nouhailler/KaraTagor",
         "tag": "v1.1.0",
         "key": "nouhailler/KaraTagor@v1.1.0/karatagor_1.1.0_all.deb/2026-06-12T19:42:50Z"
+      }
+    },
+    {
+      "id": "leanor",
+      "name": "Leanor",
+      "package": "lean-visual-lab",
+      "version": "0.3.2",
+      "architecture": "amd64",
+      "file": "Lean.Visual.Lab_0.3.2_amd64.deb",
+      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/leanor/Lean.Visual.Lab_0.3.2_amd64.deb",
+      "sha256": "ac1e42e387d56ee2379518530c06af6e23daaa055173172aeb2db4fd8e235d93",
+      "size": 4350450,
+      "source": {
+        "repo": "jeanpierrenouhailler-dot/leanor",
+        "tag": "v0.3.2",
+        "key": "jeanpierrenouhailler-dot/leanor@v0.3.2/Lean.Visual.Lab_0.3.2_amd64.deb/2026-12-29T17:32:57Z"
       }
     },
     {
@@ -336,6 +368,22 @@
         "repo": "nouhailler/Syscontrolor",
         "tag": "v0.1.3",
         "key": "nouhailler/Syscontrolor@v0.1.3/syscontrolor_0.1.3-1_all.deb/2026-03-16T20:48:58Z"
+      }
+    },
+    {
+      "id": "telegramor",
+      "name": "telegramor",
+      "package": "telegram-archive-explorer",
+      "version": "1.6.0",
+      "architecture": "all",
+      "file": "telegram-archive-explorer_1.6.0_all.deb",
+      "url": "https://github.com/nouhailler/swinux-Linux/releases/download/telegramor/telegram-archive-explorer_1.6.0_all.deb",
+      "sha256": "79680fd7cb1cc14f789a2c7d783fb61ca25d1b5c8216b5cff0746b84cb17f04b",
+      "size": 216692,
+      "source": {
+        "repo": "nouhailler/telegramor",
+        "tag": "v1.6.0",
+        "key": "nouhailler/telegramor@v1.6.0/telegram-archive-explorer_1.6.0_all.deb/2026-11-29T12:31:17Z"
       }
     },
     {
